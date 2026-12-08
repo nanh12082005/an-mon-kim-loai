@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap');
+* { box-sizing: border-box; }
+body { font-family: 'Baloo 2', 'Segoe UI', sans-serif; margin: 0; padding: 28px 20px; min-height: 100vh; color: #f1f5f9;
+       background: #1c2733; background-image: radial-gradient(#27384a 2px, transparent 2px); background-size: 26px 26px; }
+h1 { margin: 0 0 20px; font-size: 28px; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.layout { display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start; }
+canvas { background: #141a26; border: 3px solid #0f1720; border-radius: 20px; box-shadow: 6px 6px 0 #0f1720; max-width: 100%; }
+.panel { background: #2b3d52; border: 3px solid #0f1720; border-radius: 20px; box-shadow: 6px 6px 0 #0f1720;
+         padding: 18px; width: 320px; display: flex; flex-direction: column; gap: 10px; }
+.panel label { font-size: 15px; font-weight: 600; color: #cfdbe6; }
+input[type=range] { width: 100%; accent-color: #ffd166; }
+input[type=checkbox] { width: 18px; height: 18px; accent-color: #ffd166; vertical-align: middle; }
+select { font: 600 15px 'Baloo 2', sans-serif; padding: 8px 10px; border: 3px solid #0f1720; border-radius: 12px; background: #fff; color: #10181f; }
+h3 { margin: 6px 0 0; display: inline-block; align-self: flex-start; background: #ffd166; color: #10181f;
+     padding: 1px 14px; border: 3px solid #0f1720; border-radius: 999px; font-size: 15px; text-transform: uppercase; }
+.panel p { margin: 0; font-size: 15px; }
+.panel b { color: #ffd166; font-weight: 800; }
+#conclusion { background: #1c2733; border: 3px dashed #5f84a8; border-radius: 14px; padding: 10px 12px;
+              line-height: 1.45; font-style: italic; color: #cfdbe6; }
+.back { display: inline-block; margin-bottom: 14px; color: #9fd0f5; font-weight: 700; text-decoration: none; }
+.back:hover { text-decoration: underline; }
